@@ -14,13 +14,13 @@
     "ISBN": "978-0070288645"
   },
   {
-    "id": "bossi2022",
+    "id": "bossi2025",
     "type": "book",
-    "title": "Une formule voyageuse : enquête sur les circulations, appropriations et reconfigurations françaises du haïku",
+    "title": "Une formule voyageuse : enquête sur les circulations, appropriations et reconfigurations françaises du haïku",
     "author": [{ "family": "Bossi", "given": "Magali" }],
     "publisher": "MetisPresses",
     "publisher-place": "Genève",
-    "issued": { "date-parts": [[2025]] },
+    "issued": { "date-parts": [[2025]] }
   },
   {
     "id": "ota2014",
@@ -62,16 +62,18 @@
     "issued": { "date-parts": [[2007]] },
     "page": "20-44"
   },
-  {
+{
     "id": "couchoud1905",
     "type": "book",
     "title": "Au fil de l’eau",
-    "author": [{ "family": "Couchoud", "given": "Paul-Louis" }],    
-    "author": [{ "family": "Faure", "given": "André" }],
-    "author": [{ "family": "Poncin", "given": "Albert" }],
+    "author": [
+      { "family": "Couchoud", "given": "Paul-Louis" },
+      { "family": "Faure", "given": "André" },
+      { "family": "Poncin", "given": "Albert" }
+    ],
     "issued": { "date-parts": [[1905]] },
     "genre": "plaquette non commercialisée"
-  }
+  },
   {
     "id": "shirane2000",
     "type": "book",
