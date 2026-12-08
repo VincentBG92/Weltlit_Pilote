@@ -30,14 +30,14 @@
             "label": "École Danrin",
             "year": "c. 1675–1685",
             "type": "branch",
-            "detail": "Nishiyama Sōin (1605–1682) fonde l'école Danrin à Osaka en réaction contre la rigidité Teimon. Style improvisé, humour plus populaire et parfois grossier, mélange de registres (<em>zōtai</em>). Rejet des contraintes formelles excessives. L'école Danrin préfigure l'ouverture à la langue parlée et à la vie quotidienne urbaine que Bashō transformera en profondeur philosophique."
+            "detail": "Nishiyama Sōin (1605–1682) fonde l'école Danrin à Osaka en réaction contre la rigidité Teimon. Style improvisé, humour plus populaire et parfois grossier, mélange de registres (<em>zōtai</em>). Rejet des contraintes formelles excessives. L'école Danrin figure l'ouverture à la langue parlée et à la vie quotidienne urbaine."
           },
           {
             "id": "basho",
-            "label": "École Shōfū — Bashō",
+            "label": "École Shōmon — Bashō",
             "year": "1680–1694",
             "type": "main",
-            "detail": "Matsuo Bashō (1644–1694) transforme le <em>hokku</em> comique en forme poétique à part entière, dense et méditative. Son école, le style Shōfū, articule des concepts fondateurs : <em>wabi</em> (beauté dans la pauvreté), <em>sabi</em> (solitude patinée), <em>karumi</em> (légèreté tardive), <em>hosomi</em> (finesse). Le célébrissime « vieux bassin » (<em>furuike ya</em>, 1686) en est la démonstration paradigmatique. Shirane (<em>Traces of Dreams</em>, 1998) analyse comment Bashō construit une poétique du voyage et de la mémoire culturelle fondée sur des lieux-palimpsestes (<em>utamakura</em>).",
+            "detail": "Matsuo Bashō (1644–1694) transforme le <em>hokku</em> comique en forme poétique à part entière, dense et méditative. Son école, le style Shōmon, met en avant entre autres les valeurs de <em>sabi</em> (patine), <em>karumi</em> (légèreté) et <em>kokkei</em> (cocasse).",
             "children": [
               {
                 "id": "epigones",
