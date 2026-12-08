@@ -51,7 +51,6 @@
     "issued": { "date-parts": [[1902]] },
     "page": "243–362"
   },
-  
   {
     "id": "takeda2007",
     "type": "article-journal",
@@ -62,7 +61,7 @@
     "issued": { "date-parts": [[2007]] },
     "page": "20-44"
   },
-{
+  {
     "id": "couchoud1905",
     "type": "book",
     "title": "Au fil de l’eau",
